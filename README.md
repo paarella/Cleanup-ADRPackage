@@ -6,6 +6,8 @@
 
 Remove expired and long-superseded software updates from a MECM deployment package, then refresh distribution points — all in one script.
 
+This script was generated with the assistance of AI and was reviewed and verified by Pablo A.
+
 ## How it works
 
 Connects to a MECM site, enumerates updates in the target deployment package, and removes any that are:
